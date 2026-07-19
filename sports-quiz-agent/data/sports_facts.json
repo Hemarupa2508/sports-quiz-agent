@@ -1,0 +1,66 @@
+[
+  {
+    "sport": "Cricket",
+    "fact": "The first official cricket Test match was played in 1877 between Australia and England at the Melbourne Cricket Ground (MCG). Australia won by 45 runs."
+  },
+  {
+    "sport": "Cricket",
+    "fact": "The Cricket World Cup was first held in 1975 in England, won by the West Indies, who defeated Australia in the final at Lord's."
+  },
+  {
+    "sport": "Cricket",
+    "fact": "India won its first Cricket World Cup in 1983, defeating the West Indies at Lord's, led by captain Kapil Dev."
+  },
+  {
+    "sport": "Cricket",
+    "fact": "Sachin Tendulkar holds the record for the most runs scored in both Test and One Day International (ODI) cricket history."
+  },
+  {
+    "sport": "Football",
+    "fact": "The FIFA World Cup was first held in 1930. Uruguay hosted and won the tournament, defeating Argentina 4-2 in the final match in Montevideo."
+  },
+  {
+    "sport": "Football",
+    "fact": "Brazil has won the FIFA World Cup a record five times: in 1958, 1962, 1970, 1994, and 2002."
+  },
+  {
+    "sport": "Football",
+    "fact": "The UEFA Champions League is Europe's premier club football competition, first held in 1955 under the name European Cup."
+  },
+  {
+    "sport": "Football",
+    "fact": "Lionel Messi and Cristiano Ronaldo are widely regarded as two of the greatest footballers of their generation, each winning multiple Ballon d'Or awards."
+  },
+  {
+    "sport": "Badminton",
+    "fact": "The Thomas Cup, established in 1948, is the premier international men's team badminton championship. India won its historic first title in 2022 by defeating Indonesia 3-0."
+  },
+  {
+    "sport": "Badminton",
+    "fact": "Badminton has been an official Olympic sport since the 1992 Barcelona Olympics."
+  },
+  {
+    "sport": "Badminton",
+    "fact": "PV Sindhu became the first Indian woman to win an Olympic silver medal in badminton, at the 2016 Rio Olympics, and later won bronze at Tokyo 2020."
+  },
+  {
+    "sport": "Tennis",
+    "fact": "The four Grand Slam tournaments in tennis are the Australian Open, the French Open (Roland Garros), Wimbledon, and the US Open."
+  },
+  {
+    "sport": "Tennis",
+    "fact": "Novak Djokovic, Rafael Nadal, and Roger Federer are collectively known as the 'Big Three' for dominating men's tennis for nearly two decades."
+  },
+  {
+    "sport": "Tennis",
+    "fact": "Serena Williams won 23 Grand Slam singles titles, the most by any player in the Open Era."
+  },
+  {
+    "sport": "Basketball",
+    "fact": "The NBA (National Basketball Association) was founded in 1946 and is the premier professional basketball league in the world."
+  },
+  {
+    "sport": "Basketball",
+    "fact": "Michael Jordan won six NBA championships with the Chicago Bulls in the 1990s and is often considered the greatest basketball player of all time."
+  }
+]
